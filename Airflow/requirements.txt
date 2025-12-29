@@ -1,0 +1,9 @@
+openai==1.14.2
+pinecone-client==3.0.2
+pandas
+requests
+psutil
+python-dotenv
+psutil
+numpy
+mistralai>=1.5.1,<2.0.0
